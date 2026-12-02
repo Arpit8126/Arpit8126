@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="assets/hero.svg?v=1" width="100%" alt="Arpit Pandey — Full-Stack Developer & AI/ML Engineer" />
+  <img src="assets/hero.svg?v=2" width="100%" alt="Arpit Pandey — Full-Stack Developer & AI/ML Engineer" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/about-life.svg?v=1" width="100%" alt="Capabilities and Three-Slide Interests Carousel" />
+  <img src="assets/about-life.svg?v=2" width="100%" alt="Capabilities and Three-Slide Interests Carousel" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/stack.svg?v=1" width="100%" alt="Tech Stack Orbits and Grouped Skills" />
+  <img src="assets/stack.svg?v=2" width="100%" alt="Tech Stack Orbits and Grouped Skills" />
 </div>
 
 <br />
@@ -29,13 +29,13 @@
 <br />
 
 <div align="center">
-  <img src="assets/id-dashboard.svg?v=1" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
+  <img src="assets/id-dashboard.svg?v=2" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/connect.svg?v=1" width="100%" alt="Connect with Arpit Pandey" />
+  <img src="assets/connect.svg?v=2" width="100%" alt="Connect with Arpit Pandey" />
 </div>
 
 <p align="center">
