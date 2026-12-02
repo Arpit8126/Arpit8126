@@ -1,7 +1,9 @@
 # Icon & Font Sources and Licenses
 
 ## Fonts (Embedded as Base64 WOFF2)
-- **Space Grotesk** (Display, Weights 400–700): SIL Open Font License 1.1 — `SpaceGrotesk-OFL.txt`
+- **Barlow Condensed** (Display Headlines, Weights 700–800): SIL Open Font License 1.1 — `BarlowCondensed-OFL.txt`
+  - Source: https://github.com/jpt/barlow
+- **Space Grotesk** (UI Display, Weights 400–700): SIL Open Font License 1.1 — `SpaceGrotesk-OFL.txt`
   - Source: https://github.com/floriankarsten/space-grotesk
 - **Plus Jakarta Sans** (Body UI, Weights 400–700): SIL Open Font License 1.1 — `PlusJakartaSans-OFL.txt`
   - Source: https://github.com/tokotype/PlusJakartaSans

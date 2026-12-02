@@ -16,21 +16,21 @@
 
 <br />
 
-<div align="center">
-  <img src="assets/id-dashboard.svg?v=1" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
-</div>
+### Things I've built
+
+| Project | What it does | Focus |
+| :--- | :--- | :--- |
+| [**PyCode**](https://pycode-student.vercel.app/practice) ([Repo](https://github.com/Arpit8126/pycode-student)) | Isolated Python & Data Science sandbox + Codeathon exam portal | Full-Stack + Sandbox |
+| [**Pookiz**](https://pookiz.vercel.app) ([Repo](https://github.com/Arpit8126/University-Social-Media)) | Next.js SSR university social platform with anti-cheat quiz engine | Next.js + SSR |
+| [**WheatSpectral AI**](https://github.com/Arpit8126/WheatSpectral-AI) ([News](https://startupsuccessstories.in/ai-nirman-2026-36-hour-genai-hackathon/)) | **1st Rank AI NIRMAN GenAI 2026** — Deep Learning crop diagnostics across 2,000+ spectral points | Deep Learning + GenAI |
+| [**Space Station Object Detection**](https://www.linkedin.com/feed/update/urn:li:activity:7385355518984302592/) | **Top 5 Microsoft Hackathon** — Object detection prototype for space station monitoring | Computer Vision + AI |
+| [**BharatDoc**](https://github.com/Arpit8126/BharatDoc) | TypeScript digital documentation platform | TypeScript + Web |
 
 <br />
 
-### Featured Projects
-
-| Project | Stack | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **PyCode** — Online Code Editor & Codeathon Platform | TypeScript, React, Next.js, Node.js, Python Sandbox | Isolated local Python sandbox supporting Pandas, NumPy & Matplotlib test cases, faculty Codeathon portal, real-time logs & PDF/CSV reports | [Live Platform](https://pycode-student.vercel.app/practice) · [GitHub](https://github.com/Arpit8126/pycode-student) |
-| **Pookiz** — University Social Media & Quiz Engine | Next.js (SSR), TypeScript, Node.js, PostgreSQL | Unified campus social feeds with automated quiz generation, multi-role sessions, and strict anti-cheating focus & tab-switch monitors | [Live Platform](https://pookiz.vercel.app) · [GitHub](https://github.com/Arpit8126/University-Social-Media) |
-| **WheatSpectral AI** — Crop Diagnostics Platform | Deep Learning, Python, JavaScript, Full-Stack Web | **1st Rank Winner — AI NIRMAN GenAI Hackathon 2026**; visualizes crop diagnostics across 2,000+ complex spectral data points | [GitHub](https://github.com/Arpit8126/WheatSpectral-AI) · [News Feature](https://startupsuccessstories.in/ai-nirman-2026-36-hour-genai-hackathon/) |
-| **Space Station Object Detection** | Computer Vision, Deep Learning, Python | **Top 5 Finalist — Microsoft Hackathon by HackWithIndia**; high-performance prototype interface for space station monitoring | [Showcase Post](https://www.linkedin.com/feed/update/urn:li:activity:7385355518984302592/) |
-| **BharatDoc** | TypeScript, Full-Stack Web | Structured digital documentation & web platform | [GitHub](https://github.com/Arpit8126/BharatDoc) |
+<div align="center">
+  <img src="assets/id-dashboard.svg?v=1" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
+</div>
 
 <br />
 
@@ -39,11 +39,11 @@
 </div>
 
 <p align="center">
-  <a href="https://www.instagram.com/arpitcodecraft/"><strong>Instagram (@arpitcodecraft)</strong></a>
+  <a href="https://www.instagram.com/arpitcodecraft/">Instagram — @arpitcodecraft</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/arpit-pandey-9b3a23312/"><strong>LinkedIn (Arpit Pandey)</strong></a>
+  <a href="https://www.linkedin.com/in/arpit-pandey-9b3a23312/">LinkedIn</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Arpit8126"><strong>GitHub (@Arpit8126)</strong></a>
+  <a href="https://github.com/Arpit8126">GitHub — @Arpit8126</a>
   &nbsp;&middot;&nbsp;
-  <a href="mailto:arpit.pandey_bca.ds24@gla.ac.in"><strong>Email (arpit.pandey_bca.ds24@gla.ac.in)</strong></a>
+  <a href="mailto:arpit.pandey_bca.ds24@gla.ac.in">Email</a>
 </p>
