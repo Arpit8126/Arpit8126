@@ -29,7 +29,7 @@
 <br />
 
 <div align="center">
-  <img src="assets/id-dashboard.svg?v=2" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
+  <img src="assets/id-dashboard.svg?v=3" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
 </div>
 
 <br />
