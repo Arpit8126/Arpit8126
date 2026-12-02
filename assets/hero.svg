@@ -127,8 +127,8 @@
     .hero-pitch-anim { animation: hero-fade-up 0.55s ease-out 0.35s both; }
     .hero-portrait-anim { animation: hero-portrait-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
     .hero-dot { animation: hero-pulse 2.2s ease-in-out infinite; }
-    .hero-arc-red { animation: hero-spin-cw 14s linear infinite; }
-    .hero-arc-blue { animation: hero-spin-ccw 20s linear infinite; }
+    .hero-arc-red { animation: hero-spin-cw 16s linear infinite; }
+    .hero-arc-blue { animation: hero-spin-cw 16s linear infinite; }
     .hero-role1 { animation: hero-r1 12s ease-in-out infinite both; }
     .hero-role2 { animation: hero-r2 12s ease-in-out infinite both; }
     .hero-role3 { animation: hero-r3 12s ease-in-out infinite both; }
@@ -153,20 +153,18 @@
       <line x1="660" y1="580" x2="880" y2="54"/>
     </g>
 
-    <!-- Radar Glow & Concentric Rings -->
+    <!-- Radar Glow & 2 Concentric Rings -->
     <circle cx="835" cy="326" r="275" fill="url(#hero-portrait-aura)"/>
     <circle cx="835" cy="326" r="168" fill="none" stroke="#247bff" stroke-opacity="0.16" stroke-width="1"/>
-    <circle cx="835" cy="326" r="222" fill="none" stroke="#247bff" stroke-opacity="0.12" stroke-width="1"/>
-    <circle cx="835" cy="326" r="272" fill="none" stroke="#1e293b" stroke-opacity="0.30" stroke-width="1"/>
+    <circle cx="835" cy="326" r="222" fill="none" stroke="#247bff" stroke-opacity="0.13" stroke-width="1"/>
 
-    <!-- ROTATING Red & Blue Arcs on the Concentric Rings -->
+    <!-- ROTATING Red & Blue Arcs (1 per ring, opposite positions, same clockwise direction) -->
     <g transform="translate(835,326)">
       <g class="hero-arc-red">
-        <path d="M -140 -172 A 222 222 0 0 1 -78 -208" fill="none" stroke="#ff354f" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M -142.7 -170.0 A 222 222 0 0 1 -68.6 -211.1" fill="none" stroke="#ff354f" stroke-width="2.8" stroke-linecap="round"/>
       </g>
       <g class="hero-arc-blue">
-        <path d="M 185 -118 A 222 222 0 0 1 215 -56" fill="none" stroke="#247bff" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M -212 64 A 222 222 0 0 1 -180 128" fill="none" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+        <path d="M 118.8 118.8 A 168 168 0 0 1 51.9 159.8" fill="none" stroke="#247bff" stroke-width="2.5" stroke-linecap="round"/>
       </g>
     </g>
 

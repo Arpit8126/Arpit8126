@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=4" width="100%" alt="Arpit Pandey — Full-Stack Developer & AI/ML Engineer" />
+  <img src="assets/hero.svg?v=5" width="100%" alt="Arpit Pandey — Full-Stack Developer & AI/ML Engineer" />
 </div>
 
 <br />
