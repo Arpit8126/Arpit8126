@@ -202,8 +202,8 @@
 
     <rect x="652" y="148" width="174" height="114" rx="12" fill="#091022" stroke="#182647" stroke-width="1.2"/>
     <text x="672" y="172" class="idd-mono" font-size="10.5" fill="#64748b" letter-spacing="1">REPOSITORIES</text>
-    <text x="672" y="220" class="idd-display" font-size="48" font-weight="800" fill="#247bff">28</text>
-    <text x="672" y="246" class="idd-mono" font-size="10" fill="#64748b">PUBLIC GITHUB</text>
+    <text x="672" y="220" class="idd-display" font-size="48" font-weight="800" fill="#247bff">40+</text>
+    <text x="672" y="246" class="idd-mono" font-size="10" fill="#64748b">GITHUB TOTAL</text>
 
     <rect x="842" y="148" width="174" height="114" rx="12" fill="#091022" stroke="#182647" stroke-width="1.2"/>
     <text x="862" y="172" class="idd-mono" font-size="10.5" fill="#64748b" letter-spacing="1">REPO STARS</text>

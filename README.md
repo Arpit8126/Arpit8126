@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=2" width="100%" alt="Arpit Pandey — Full-Stack Developer & AI/ML Engineer" />
+  <img src="assets/hero.svg?v=4" width="100%" alt="Arpit Pandey — Full-Stack Developer & AI/ML Engineer" />
 </div>
 
 <br />
@@ -29,13 +29,13 @@
 <br />
 
 <div align="center">
-  <img src="assets/id-dashboard.svg?v=3" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
+  <img src="assets/id-dashboard.svg?v=4" width="100%" alt="Developer ID Card and Verified GitHub Metrics" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/connect.svg?v=2" width="100%" alt="Connect with Arpit Pandey" />
+  <img src="assets/connect.svg?v=4" width="100%" alt="Connect with Arpit Pandey" />
 </div>
 
 <p align="center">
@@ -45,5 +45,5 @@
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/Arpit8126">GitHub — @Arpit8126</a>
   &nbsp;&middot;&nbsp;
-  <a href="mailto:arpit.pandey_bca.ds24@gla.ac.in">Email</a>
+  <a href="mailto:arpitcodecraft@gmail.com">Email — arpitcodecraft@gmail.com</a>
 </p>
